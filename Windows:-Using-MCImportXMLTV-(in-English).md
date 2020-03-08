@@ -1,8 +1,5 @@
 ![MCimportXMLTV](http://i.imgur.com/4mCuk7a.png)
 
-Info about MCimportXMLTV (in English)
-==============
-
 This program was created to get the most out of the XMLTV feed via TIMEFOR.TV, but it has also been tested using other feed than TIMEFOR.TV, but I do not know of other suppliers who can provide these types of data in Denmark.
 
 **To use the new program with xmltv.se:**
