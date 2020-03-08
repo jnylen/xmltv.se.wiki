@@ -1,6 +1,3 @@
-Linux kvikguide til XMLTV.se (in Danish)
-==============
-
 From [recordere.dk](http://forum.recordere.dk/forum_posts.asp?TID=135355&PID=1433643&title=alternativer-til-timefortv#1433643), thanks Cyberguyen.
 
 1. Hent XMLTV perl filerne fra http://sourceforge.net/projects/xmltv/files/xmltv/
